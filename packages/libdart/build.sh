@@ -3,9 +3,9 @@ TERMUX_PKG_DESCRIPTION="Dynamic Animation and Robotics Toolkit"
 TERMUX_PKG_GROUPS="science"
 TERMUX_PKG_LICENSE="BSD 2-Clause"
 TERMUX_PKG_MAINTAINER="Pooya Moradi <pvonmoradi@gmail.com>"
-TERMUX_PKG_VERSION="6.20.3"
+TERMUX_PKG_VERSION="6.20.4"
 TERMUX_PKG_SRCURL="https://github.com/dartsim/dart/archive/refs/tags/v$TERMUX_PKG_VERSION.tar.gz"
-TERMUX_PKG_SHA256=da78699a52468ac0931a4e03026ad2ff8a6bb03da99a23ba3fa2f7c58ee85538
+TERMUX_PKG_SHA256=e8ea697477d15f2f2f4f6fb1f8c0a7461a416d05018df687f6d03f3fd50154c5
 TERMUX_PKG_AUTO_UPDATE=true
 TERMUX_PKG_EXCLUDED_ARCHES="arm, i686"
 # FIXME add ipopt, nlopt, snopt  after a proper FORTRAN compiler is
@@ -13,7 +13,6 @@ TERMUX_PKG_EXCLUDED_ARCHES="arm, i686"
 # FIXME why pagmo is not detected by build system?
 # FIXME add urdfdom
 TERMUX_PKG_DEPENDS="libc++, eigen, assimp, libccd, libfcl, fmt, libspdlog, libbullet, libode, libpagmo, octomap, libtinyxml2"
-TERMUX_PKG_BUILD_DEPENDS="octomap-static"
 
 TERMUX_PKG_EXTRA_CONFIGURE_ARGS="
 -DDART_VERBOSE=ON
@@ -27,4 +26,5 @@ TERMUX_PKG_EXTRA_CONFIGURE_ARGS="
 -DDART_FORCE_COLORED_OUTPUT=OFF
 -DDART_DOWNLOAD_DEPENDENT_PACKAGES=OFF
 -DDART_TREAT_WARNINGS_AS_ERRORS=OFF
+-DCMAKE_CXX_STANDARD=17
 "
